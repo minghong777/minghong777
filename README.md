@@ -6,6 +6,8 @@ I combine a computer science foundation with hands-on experience in API automati
 
 ## Featured Projects
 
+- **[Crypto AI Market Brief](https://github.com/minghong777/crypto-ai-market-brief)**
+  AI crypto market monitor and daily brief assistant built with Python, Streamlit, Plotly, and Binance Spot + USD-M Futures APIs, with automatic offline snapshot fallback, bilingual (English / 繁體中文) 4-section daily briefs, configurable anomaly/volatility/funding alerts, data-grounded BD client talking points, CLI, and 20 automated offline pytest tests with GitHub Actions CI.
 - **[CommerceFlow — E-Commerce Operations & Analytics Pipeline](https://github.com/minghong777/ecommerce-api-automation)** ([Live Demo](https://ecommerce-api-automation.streamlit.app/))
   Python operations reporting toolkit with REST API integration, Streamlit analytics dashboard, safe CSV/Excel exports, verified Google Sheets sync, and 96 automated tests.
 - **[Universal Data Automation Toolkit](https://github.com/minghong777/universal-data-automation-toolkit)**
